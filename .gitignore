@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.zip
+*.tgz
+.idea/
+.vscode/
+.pytest_cache/
+
+# Raw/full-line seismic data are too large for normal GitHub pushes.
+data/raw/
+*.sgy
+data/prepared/Line_001.npy
+data/prepared/Line_001_ffid.npy
+data/prepared/Line_001_tracf.npy
+data/prepared/Line_001_twt.npy
